@@ -46,6 +46,9 @@ finish = False
 
 player_left = Player('ракетка.png', 2, 10, 60, 143, 10)
 player_right = Player('ракетка.png', win_w - 55, win_h - 153, 60, 143, 10)
+
+ball = Ball("ball.png", win_w / 2, win_h / 2, 50, 50, 25)
+
 while run:
     for e in event.get():
         if e.type == QUIT:
@@ -59,6 +62,7 @@ while run:
 
         player_left.reset()
         player_right.reset()
+        ball.reset()
             
     display.update()
     clock.tick(FPS)
